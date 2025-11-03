@@ -10,7 +10,7 @@
 		<dependency>
 		    <groupId>com.microsoft.sqlserver</groupId>
 		    <artifactId>mssql-jdbc</artifactId>
-		    <version>8.2.0.jre11</version>
+		    <version>10.2.4.jre11</version>
 		</dependency>
 	
 		<!-- https://mvnrepository.com/artifact/commons-dbcp/commons-dbcp -->
